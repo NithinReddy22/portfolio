@@ -1,18 +1,13 @@
-# 🕹️ Ready Player One // OASIS Cyberpunk Pixel Portfolio
+# Puluputturi Nithin Reddy — Portfolio
 
-A high-performance, retro 8-bit/16-bit arcade-themed personal website for **Puluputturi Nithin Reddy**.
+A responsive, accessible portfolio for software systems engineering and AI research.
 
-Built with:
-- **Vanilla HTML5, CSS3, & Modern JavaScript** (Zero bloated frameworks, instantaneous load time)
-- **Retro Web Audio API Synthesizer** (Custom 8-bit sound effects synthesized dynamically without external audio assets)
-- **Ready Player One / OASIS Cyberpunk Design Language**
-  - Fonts: `'Press Start 2P'`, `'Silkscreen'`, `'VT323'`
-  - CRT Scanlines & Screen Vignette Overlay (with real-time toggle)
-  - Interactive OASIS CLI Terminal Emulator (executable commands: `help`, `about`, `skills`, `papers`, `gre`, `contact`, `easteregg`)
-  - RPG Character Stat Gauges (GRE 170/170 Quant, 99.9% Systems Reliability, 50-80% Edge Compute Savings)
-  - Mission Log / Quest Journal filtering (AI & Vision vs. Systems)
-  - Arsenal / Inventory Tech Stack Grid
-  - Dungeon EXP Timeline (Psiog Digital & Amrita Vishwa Vidyapeetham)
+Built with vanilla HTML, CSS, and JavaScript. It has no runtime framework dependency and includes:
+
+- Responsive desktop and mobile layouts
+- Accessible navigation and skip link
+- Research, experience, project, publication, and contact sections
+- Reduced-motion support
 
 ---
 
